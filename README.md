@@ -51,9 +51,9 @@ I am **Mohammad Amin Miri**, a **Next.js Developer & Web Designer** focused on b
 
 | Project | Description | Stack | Live Demo |
 | :--- | :--- | :--- | :--- |
-| **[next-ecommerce-cms](https://github.com/mohammadAmin-miri/next-ecommerce-cms)** | Full-stack RTL E-Commerce & CMS with RBAC, Demo Admin panel, analytics & store management | Next.js 16, React 19, TypeScript, Tailwind v4, MongoDB, Auth.js v5 | [Live Preview](https://next-ecommerce-cms-demo.netlify.app) |
-| **[lux-media](https://github.com/mohammadAmin-miri/lux-media)** | Full-stack RTL tech magazine & editorial platform with search (`Ctrl+K`), bookmarks & dashboard | Next.js 15, TypeScript, Prisma, MySQL | [Live Preview](https://lux-media-demo.netlify.app) |
-| **[next-bootstrap-shop](https://github.com/mohammadAmin-miri/next-bootstrap-shop)** | Modern RTL e-commerce storefront with dynamic product pages & interactive shopping cart | Next.js App Router, TypeScript, Bootstrap 5 | [Live Preview](https://digistore-next-shop.netlify.app) |
+| **[next-ecommerce-cms](https://github.com/mohammadAmin-miri/next-ecommerce-cms)** | Full-stack RTL E-Commerce & CMS with RBAC, Demo Admin panel, analytics & store management | Next.js 16, React 19, TypeScript, Tailwind v4, MongoDB, Auth.js v5 | [Live Preview](https://p.viracraft.ir/next-ecommerce-cms/) |
+| **[lux-media](https://github.com/mohammadAmin-miri/lux-media)** | Full-stack RTL tech magazine & editorial platform with search (`Ctrl+K`), bookmarks & dashboard | Next.js 15, TypeScript, Prisma, MySQL | [Live Preview](https://p.viracraft.ir/lux-media/) |
+| **[next-bootstrap-shop](https://github.com/mohammadAmin-miri/next-bootstrap-shop)** | Modern RTL e-commerce storefront with dynamic product pages & interactive shopping cart | Next.js App Router, TypeScript, Bootstrap 5 | [Live Preview](https://p.viracraft.ir/next-bootstrap-shop/) |
 | **ViraCraft** | Personal web design & Next.js development showcase | Next.js, TypeScript | [viracraft.ir](https://viracraft.ir) |
 
 ---
@@ -75,9 +75,9 @@ I am **Mohammad Amin Miri**, a **Next.js Developer & Web Designer** focused on b
 
 | پروژه | توضیحات | تکنولوژی‌ها | پیش‌نمایش آنلاین |
 | :--- | :--- | :--- | :--- |
-| **[next-ecommerce-cms](https://github.com/mohammadAmin-miri/next-ecommerce-cms)** | سیستم جامع فروشگاهی و مدیریت محتوا (CMS) با پنل ادمین، نمودارهای تحلیلی و کنترل دسترسی (RBAC) | Next.js 16، React 19، TypeScript، MongoDB، Tailwind v4 | [مشاهده دمو](https://next-ecommerce-cms-demo.netlify.app) |
-| **[lux-media](https://github.com/mohammadAmin-miri/lux-media)** | مجله و پلتفرم خبری-آموزشی با جستجوی سریع، نشان‌گذاری مقالات و پنل کاربری | Next.js 15، TypeScript، Prisma، MySQL | [مشاهده دمو](https://lux-media-demo.netlify.app) |
-| **[next-bootstrap-shop](https://github.com/mohammadAmin-miri/next-bootstrap-shop)** | فروشگاه اینترنتی مدرن و واکنش‌گرا با صفحات محصول و سبد خرید تعاملی | Next.js App Router، TypeScript، Bootstrap 5 | [مشاهده دمو](https://digistore-next-shop.netlify.app) |
+| **[next-ecommerce-cms](https://github.com/mohammadAmin-miri/next-ecommerce-cms)** | سیستم جامع فروشگاهی و مدیریت محتوا (CMS) با پنل ادمین، نمودارهای تحلیلی و کنترل دسترسی (RBAC) | Next.js 16، React 19، TypeScript، MongoDB، Tailwind v4 | [مشاهده دمو](https://p.viracraft.ir/next-ecommerce-cms/) |
+| **[lux-media](https://github.com/mohammadAmin-miri/lux-media)** | مجله و پلتفرم خبری-آموزشی با جستجوی سریع، نشان‌گذاری مقالات و پنل کاربری | Next.js 15، TypeScript، Prisma، MySQL | [مشاهده دمو](https://p.viracraft.ir/lux-media/) |
+| **[next-bootstrap-shop](https://github.com/mohammadAmin-miri/next-bootstrap-shop)** | فروشگاه اینترنتی مدرن و واکنش‌گرا با صفحات محصول و سبد خرید تعاملی | Next.js App Router، TypeScript، Bootstrap 5 | [مشاهده دمو](https://p.viracraft.ir/next-bootstrap-shop/) |
 | **ویراکرفت (ViraCraft)** | وب‌سایت رسمی و برند شخصی طراحی و توسعه وب | Next.js، TypeScript | [viracraft.ir](https://viracraft.ir) |
 
 </div>
